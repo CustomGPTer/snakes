@@ -12,6 +12,18 @@
 
 Snakes is the classic phone snake game with modern extras: classic and modern modes, daily and weekly challenges, custom mazes, a computer opponent and two-player duels, retro phone screens and statistics. No internet permission.
 
+### Games
+
+- **Classic and modern:** The original rules, or a modern twist.
+- **Challenges:** Daily and weekly mazes with rewards.
+- **Duels:** Against the computer or a friend on one phone.
+
+### Extras
+
+- **Maze designer:** Build and save your own.
+- **Retro phone looks:** Classic LCD screens and colours.
+- **Statistics:** Longest snake, streaks and lifetime score.
+
 ## Download the Snakes APK
 
 - **Official download:** [torusapps.com/snakes](https://torusapps.com/snakes/), with the app's screens, release notes and privacy X-ray.

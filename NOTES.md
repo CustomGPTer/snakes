@@ -1,7 +1,7 @@
-Snakes 1.0.5: a breather, and Zen counts.
+Snakes 1.0.6: longer music.
 
-- After losing a life there's a second to see where your snake is and pick a direction.
-- Zen scores and coins are added to your records whenever you leave. You can still carry the game on later.
+- All five soundtracks now run for one to one and a half minutes before they repeat, up from 7 to 11 seconds. Each still opens with the tune you know.
+- The app is about 1 MB smaller to download.
 
 Installs over the earlier version and keeps everything.
 

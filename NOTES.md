@@ -1,7 +1,5 @@
-Snakes 1.0.7
+## Snakes 1.0.8
 
-New
-- Now in eight languages: English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
-- Snakes follows your phone's language, or pick one in Settings > Language.
+- Settings > About shows the version you really have, in all eight languages. It had stayed at 1.0.3.
 
-Nothing else has changed. Install over your current Snakes to keep everything.
+Installs over the earlier version and keeps everything.
